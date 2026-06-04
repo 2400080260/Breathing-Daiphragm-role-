@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon Respiration Sim!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🫁 The Amazing Breathing Machine!</h1>
+        <p>Click on any organ crew member to see their superpower, or use the simulation!</p>
+    </header>
+
+    <main class="container">
+        <section class="simulation-box">
+            <h2>Interactive Simulation</h2>
+            <div id="chest-cavity" class="breathe-in">
+                <div class="cartoon-lung left-lung"></div>
+                <div class="cartoon-lung right-lung"></div>
+                <div id="diaphragm"></div>
+            </div>
+            <button id="breath-btn">Breathe Out</button>
+            <p id="status-text">Inhaling: Diaphragm moves DOWN, lungs expand!</p>
+        </section>
+
+        <section class="info-box">
+            <h2>Meet Your Respiratory Crew</h2>
+            <p class="hint">👉 Click an organ to explore!</p>
+            
+            <div class="organ-card" data-title="Nose & Mouth" data-icon="👃" data-fun="The Front Gates" 
+                 data-desc="They take in air! The tiny hairs inside your nose act like micro-brooms to catch dust and bugs so they don't get into your body. They also warm up cold air so your body stays cozy.">
+                <span class="organ-icon">👃</span>
+                <div>
+                    <h3>Nose & Mouth</h3>
+                    <p>Click to see its superpower! 🌟</p>
+                </div>
+            </div>
+
+            <div class="organ-card" data-title="Trachea (Windpipe)" data-icon="🧣" data-fun="The Air Waterslide" 
+                 data-desc="This is a super strong tube made of crunchy rings (like a vacuum hose!). It's a one-way highway that rushes air straight down into your chest without letting it get crushed.">
+                <span class="organ-icon">🧣</span>
+                <div>
+                    <h3>Trachea (Windpipe)</h3>
+                    <p>Click to see its superpower! 🌟</p>
+                </div>
+            </div>
+
+            <div class="organ-card" data-title="The Lungs" data-icon="🫁" data-fun="The Oxygen Balloons" 
+                 data-desc="You have two of them, and they are like big, squishy pink sponges! They take the good stuff (Oxygen) from the air and hand it to your blood, then catch the waste gas (Carbon Dioxide) to blow it away.">
+                <span class="organ-icon">🫁</span>
+                <div>
+                    <h3>The Lungs</h3>
+                    <p>Click to see its superpower! 🌟</p>
+                </div>
+            </div>
+
+            <div class="organ-card" data-title="The Diaphragm" data-icon="💪" data-fun="The Muscle Engine" 
+                 data-desc="The ultimate hero! This flat muscle sits under your lungs. When it pulls DOWN, it creates a vacuum that sucks fresh air into your lungs. When it relaxes and domes UP, it squishes your lungs to push the old air out.">
+                <span class="organ-icon">💪</span>
+                <div>
+                    <h3>The Diaphragm</h3>
+                    <p>Click to see its superpower! 🌟</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="organ-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span id="close-btn">&times;</span>
+            <div id="modal-badge"></div>
+            <h2 id="modal-title">Organ Name</h2>
+            <h4 id="modal-fun-title">Superpower</h4>
+            <p id="modal-desc">Detailed kid-friendly text goes here.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
